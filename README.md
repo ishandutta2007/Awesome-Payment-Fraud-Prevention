@@ -125,4 +125,17 @@ Let's be honest about the gap between open-source transaction classifiers and co
 
 ## Star History 📊
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Payment-Fraud-Prevention&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Payment-Fraud-Prevention&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Payment-Fraud-Prevention&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Payment-Fraud-Prevention&type=date&legend=top-left)
+
+---
+
+## Support ❤️
+
+If you find this repository helpful, please consider supporting it:
+
+- ⭐ **Star** this repository
+- 🍴 **Fork** it for your own use
+- 🔗 **Share** it with your network
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Thank you for your support! Your contributions help keep this list updated and maintained. 🙏
