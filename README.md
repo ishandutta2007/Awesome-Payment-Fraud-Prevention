@@ -67,7 +67,7 @@ The sector is **moderately concentrated**—the top 5 vendors (Stripe Radar, Sif
 
 ## Open-Source GitHub Projects 💻
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[yzhao062/anomaly-detection-resources](https://github.com/yzhao062/anomaly-detection-resources)** | [![Stars](https://img.shields.io/github/stars/yzhao062/anomaly-detection-resources?style=social)](https://github.com/yzhao062/anomaly-detection-resources/stargazers) | Anomaly detection related books, papers, videos, and toolboxes. Last update late 2025 for LLM and VLM works! Comprehensive resource hub for fraud detection research. |
 | **[benedekrozemberczki/awesome-fraud-detection-papers](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers)** | [![Stars](https://img.shields.io/github/stars/benedekrozemberczki/awesome-fraud-detection-papers?style=social)](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers/stargazers) | A curated list of data mining papers about fraud detection. Excellent academic reference for fraud detection algorithms and methodologies. |
@@ -90,7 +90,7 @@ The sector is **moderately concentrated**—the top 5 vendors (Stripe Radar, Sif
 | **[cloudacademy/fraud-detection](https://github.com/cloudacademy/fraud-detection)** | [![Stars](https://img.shields.io/github/stars/cloudacademy/fraud-detection?style=social)](https://github.com/cloudacademy/fraud-detection/stargazers) | Fraud Detection model build with Python (numpy, scipy, pandas, scikit-learn), basic ML pipeline for fraud scoring. |
 | **[phuchoang2603/payment-gateway-fraud-detection](https://github.com/phuchoang2603/payment-gateway-fraud-detection)** | [![Stars](https://img.shields.io/github/stars/phuchoang2603/payment-gateway-fraud-detection?style=social)](https://github.com/phuchoang2603/payment-gateway-fraud-detection/stargazers) | Scalable realtime payment gateway fraud detection system. Streaming architecture for real-time fraud scoring. |
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
 ---
 
